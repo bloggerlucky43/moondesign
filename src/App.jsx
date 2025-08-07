@@ -10,14 +10,14 @@ function App() {
   useEffect(() => {
     const timer = setTimeout(() => {
       setShowSplash(false);
-    }, 5000);
+    }, 6000);
 
     return () => clearTimeout(timer);
   }, []);
   useEffect(() => {
     AOS.init({
       delay: 200,
-      duration: 2500,
+      duration: 2000,
       easing: "ease-in-out",
       once: false,
     });
