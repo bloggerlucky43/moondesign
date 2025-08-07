@@ -1,0 +1,59 @@
+.projects {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: whitesmoke;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.projects-title {
+  font-size: 2rem;
+  color: #6b2b24;
+  margin-bottom: 30px;
+}
+
+.projects-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.project-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 300px;
+  text-align: left;
+}
+
+.project-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card-text {
+  padding: 15px;
+  font-size: 14px;
+}
+
+.card-text h4 {
+  margin-bottom: 10px;
+}
+
+.see-more {
+  background-color: #6b2b24;
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.see-more:hover {
+  background-color: #8a3b32;
+}

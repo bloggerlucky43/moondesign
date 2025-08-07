@@ -1,0 +1,42 @@
+.app-container {
+  overflow: hidden;
+}
+.background-splash {
+  height: 100vh;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.split-text {
+  z-index: 10;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-weight: 800;
+  justify-self: center;
+  font-size: 2rem;
+  padding: 1rem;
+}
+
+@media (max-width: 599px) {
+  .split-text {
+    width: 50vw;
+    font-size: 1.6rem;
+    font-weight: 500;
+  }
+}
+/* 
+.split-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  font-size: 2rem;
+  z-index: 10; 
+  padding: 1rem;
+} */

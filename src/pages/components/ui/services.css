@@ -1,0 +1,46 @@
+/* src/components/Services.css */
+
+.services-section {
+  background-color: #fdf2e9;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.services-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #702e1c;
+}
+
+.services-container {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 4rem;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease;
+  max-width: 200px;
+}
+
+.service-card img {
+  width: 18rem;
+  height: 18rem;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  font-size: 1rem;
+  color: #333;
+  font-weight: 500;
+}
+
+.service-card:hover {
+  transform: scale(1.06);
+}

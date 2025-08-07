@@ -1,0 +1,49 @@
+.form {
+  background-color: rgba(234, 227, 210, 1);
+  height: 45vh;
+  padding: 2rem;
+}
+.form-control {
+  display: flex;
+  flex-direction: column;
+}
+.form-control label {
+  margin-bottom: 6px;
+}
+.form-control input,
+textarea {
+  width: 30vw;
+  margin-bottom: 2vh;
+  padding: 1rem;
+  border-radius: 9px;
+  border: none;
+}
+.form-control input,
+textarea:focus {
+  outline: none;
+  border: solid 1px;
+  border-color: rgba(114, 35, 22, 1);
+}
+.form button {
+  background-color: rgba(114, 35, 22, 1);
+  border: none;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 30vw;
+  color: white;
+}
+
+@media (max-width: 599px) {
+  .form {
+    height: 45vh;
+  }
+
+  .form-control input,
+  textarea {
+    width: 76vw;
+    margin-bottom: 1.2vh;
+  }
+  .form button {
+    width: 82vw;
+  }
+}
