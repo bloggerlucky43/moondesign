@@ -13,7 +13,7 @@ const Splash = () => {
 
       <div className="split">
         <SplitText
-          text="MOON Designs..."
+          text="MOON Designs"
           className="split-text"
           delay={200}
           duration={3}
